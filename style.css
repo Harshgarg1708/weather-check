@@ -1,0 +1,256 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    width:100vw;
+    height:100vh;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: orange;
+    
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    background-color:orange;
+    padding:20px;
+}
+
+.main{
+    width:40%;
+    min-height:60%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    background-color:blue;
+    border:3px solid green;
+    border-radius:15px;
+    padding:25px;
+}
+
+#cityName,
+#btn,
+.firstDiv > button{
+    font-size:20px;
+    padding:10px;
+    border:none;
+    cursor:pointer;
+}
+
+#cityName{
+    width:280px;
+}
+
+.firstDiv{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    gap:8px;
+}
+
+.firstDiv > p{
+    text-align:center;
+    font-size:1.7rem;
+}
+
+.secondDiv{
+    margin-top:10px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+#weatherInfo{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    gap:16px;
+}
+
+#jeevan{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+}
+
+#temp{
+    font-size:3rem;
+}
+
+#city{
+    font-size:1.5rem;
+}
+
+#otherInfo{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:80px;
+    flex-wrap:wrap;
+}
+
+#wind{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    gap:8px;
+}
+
+#wind > p{
+    font-size:20px;
+}
+
+/* ==========================
+   Large Tablets (992px)
+========================== */
+
+@media (max-width:992px){
+
+    .main{
+        width:60%;
+    }
+
+    #otherInfo{
+        gap:40px;
+    }
+}
+
+/* ==========================
+   Tablets (768px)
+========================== */
+
+@media (max-width:768px){
+
+    .main{
+        width:80%;
+        padding:20px;
+    }
+
+    #cityName{
+        width:100%;
+    }
+
+    #temp{
+        font-size:2.5rem;
+    }
+
+    #city{
+        font-size:1.3rem;
+    }
+
+    .firstDiv > p{
+        font-size:1.4rem;
+    }
+
+    #otherInfo{
+        gap:25px;
+    }
+
+    #wind > p{
+        font-size:18px;
+    }
+}
+
+/* ==========================
+   Mobile Phones (480px)
+========================== */
+
+@media (max-width:480px){
+
+    body{
+        padding:15px;
+    }
+
+    .main{
+        width:100%;
+        padding:18px;
+    }
+
+    #cityName,
+    #btn{
+        width:100%;
+        font-size:16px;
+    }
+
+    .secondDiv{
+        flex-direction:column;
+        width:100%;
+    }
+
+    #temp{
+        font-size:2rem;
+    }
+
+    #city{
+        font-size:1.2rem;
+    }
+
+    .firstDiv > p{
+        font-size:1.2rem;
+    }
+
+    #otherInfo{
+        flex-direction:column;
+        gap:18px;
+    }
+
+    #wind > p{
+        font-size:16px;
+    }
+}
+
+/* ==========================
+   Very Small Devices (320px)
+========================== */
+
+@media (max-width:320px){
+
+    .main{
+        padding:15px;
+    }
+
+    #cityName,
+    #btn{
+        font-size:14px;
+        padding:8px;
+    }
+
+    #temp{
+        font-size:1.8rem;
+    }
+
+    #city{
+        font-size:1rem;
+    }
+
+    .firstDiv > p{
+        font-size:1rem;
+    }
+
+    #wind > p{
+        font-size:14px;
+    }
+}
